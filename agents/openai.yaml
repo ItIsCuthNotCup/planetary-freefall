@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planetary Freefall"
+  short_description: "Film immersive first-person planetary descents"
+  default_prompt: "Use $planetary-freefall to film a first-person fall through the atmosphere of an ice giant."
